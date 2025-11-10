@@ -17,3 +17,12 @@
     @apply py-10 sm:py-20;
   }
 }
+
+.testimonials-swiper .swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+.testimonials-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+}

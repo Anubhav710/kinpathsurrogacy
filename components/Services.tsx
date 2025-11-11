@@ -110,7 +110,7 @@ const Services = () => {
               </li>
             </ul>
             {/* Buttons  */}
-            <div className="mt-10 flex flex-col gap-y-5">
+            <div className="my-10 flex flex-col gap-y-5">
               <PimaryButton className="bg-dark-brown text-brown-primary hover:text-dark-brown">
                 Our surrogacy programs
               </PimaryButton>
@@ -149,34 +149,29 @@ const Services = () => {
             {/* Left Side  */}
             <p className="text-brown-primary flex flex-1 items-center gap-x-2 font-semibold tracking-wider">
               <span className="bg-brown-primary relative inline-block size-2 rounded-full"></span>{" "}
-              <span className="inline-block">For Intended Parents</span>
+              <span className="inline-block">For Egg Donors</span>
             </p>
 
             {/* right side  */}
             <div className="text-brown-primary text-md flex-2 space-y-3 lg:space-y-5">
-              <h2 className="text-3xl font-bold">Your Family. Our Priority.</h2>
+              <h2 className="text-3xl font-bold">Make a Powerful Impact</h2>
               <p className="sm:text-lg">
-                Choosing surrogacy is a big step. At KinPath, we make it{" "}
-                <span className="font-bold">easier,</span>
-                <span className="font-bold">safer,</span>
-                and more <span className="font-bold">transparent.</span>
+                Your decision can help someone build a family. We’ll support you
+                every step of the way.
               </p>
 
               <ul className="padding-x list-disc space-y-2 font-medium">
-                <li>Programs in Mexico, Colombia, Ghana, and Thailand</li>
-                <li>
-                  Legal guidance and full coordination from start to finish
-                </li>
-                <li>Personalized support with multilingual communication</li>
-                <li>24/7 assistance — we’re always just a message away</li>
-                <li>
-                  Fixed-cost packages available. As a general guide, our most
-                  expensive program costs about half of a comparable one in the
-                  US. Fees range from ₹42,000 to ₹80,000.
-                </li>
+                <li>Safe, professional clinic partnerships</li>
+                <li>Clear medical process and full legal protection</li>
+                <li>Emotional support throughout your experience</li>
+                <li>Fair compensation and ethical treatment</li>
               </ul>
+              <p className="my-2">
+                We value your generosity — and we’re here to protect your
+                health, rights, and dignity.
+              </p>
               {/* Buttons  */}
-              <div className="mt-10 flex flex-col gap-y-5">
+              <div className="my-10 flex flex-col gap-y-5">
                 <PimaryButton className="text-brown-primary hover:text-dark-brown">
                   Read the Egg Donor FAQ
                 </PimaryButton>
@@ -184,7 +179,7 @@ const Services = () => {
               {/* Image Container  */}
               <div className="relative max-w-[860px]">
                 <Image
-                  src={"/images/service-1.webp"}
+                  src={"/images/service-2.webp"}
                   alt="image"
                   width={1546}
                   height={1034}
@@ -192,10 +187,10 @@ const Services = () => {
                 />
                 <div className="tags text-dark-brown">
                   <p className="bg-secondary absolute top-7 left-5 w-fit rounded-full px-5 py-1 text-lg font-semibold">
-                    220+ babies born
+                    partnership
                   </p>
                   <p className="bg-secondary absolute right-5 bottom-7 w-fit rounded-full px-5 py-1 text-lg font-semibold">
-                    102 active cases
+                    emotional support
                   </p>
                 </div>
               </div>
@@ -212,54 +207,51 @@ const Services = () => {
           {/* Left Side  */}
           <p className="text-dark-brown flex flex-1 items-center gap-x-2 font-semibold tracking-wider">
             <span className="bg-dark-brown relative inline-block size-2 rounded-full"></span>{" "}
-            <span className="inline-block">For Intended Parents</span>
+            <span className="inline-block">For Surrogate Mothers</span>
           </p>
 
           {/* right side  */}
           <div className="text-dark-brown text-md flex-2 space-y-3 lg:space-y-5">
-            <h2 className="text-3xl font-bold">Your Family. Our Priority.</h2>
+            <h2 className="text-3xl font-bold">Give the Gift of Life</h2>
             <p className="sm:text-lg">
-              Choosing surrogacy is a big step. At KinPath, we make it{" "}
-              <span className="font-bold">easier,</span>
-              <span className="font-bold">safer,</span>
-              and more <span className="font-bold">transparent.</span>
+              As a surrogate, you play a central role in someone’s dream of
+              becoming a parent. We’re here to make sure your journey is safe,
+              supported, and respected.
             </p>
 
             <ul className="padding-x list-disc space-y-2 font-medium">
-              <li>Programs in Mexico, Colombia, Ghana, and Thailand</li>
-              <li>Legal guidance and full coordination from start to finish</li>
-              <li>Personalized support with multilingual communication</li>
-              <li>24/7 assistance — we’re always just a message away</li>
-              <li>
-                Fixed-cost packages available. As a general guide, our most
-                expensive program costs about half of a comparable one in the
-                US. Fees range from ₹42,000 to ₹80,000.
-              </li>
+              <li>Ethical, legal, and transparent surrogacy programs</li>
+              <li>Emotional and medical support at every stage</li>
+              <li>Guaranteed compensation and clear agreements</li>
+              <li>A team that puts your health and well-being first</li>
             </ul>
+            <p className="my-2">
+              We stand beside you — before, during, and after the birth.
+            </p>
             {/* Buttons  */}
-            <div className="mt-10 flex flex-col gap-y-5">
+            <div className="my-10 flex flex-col gap-y-5">
               <PimaryButton className="bg-dark-brown text-brown-primary hover:text-dark-brown">
-                Our surrogacy programs
+                Become a Surrogate
               </PimaryButton>
-              <PimaryButton className="ring-dark-brown text-primary ring">
-                Speak to a Specialist
+              <PimaryButton className="ring-dark-brown text-dark-brown ring">
+                Read the Surrogate FAQ
               </PimaryButton>
             </div>
             {/* Image Container  */}
             <div className="relative max-w-[860px]">
               <Image
-                src={"/images/service-1.webp"}
+                src={"/images/service-3.webp"}
                 alt="image"
                 width={1546}
                 height={1034}
-                className="rounded-4xl"
+                className="aspect-15/9 w-full rounded-4xl object-cover object-top"
               />
               <div className="tags text-dark-brown">
                 <p className="bg-secondary absolute top-7 left-5 w-fit rounded-full px-5 py-1 text-lg font-semibold">
-                  220+ babies born
+                  ethical surrogacy
                 </p>
                 <p className="bg-secondary absolute right-5 bottom-7 w-fit rounded-full px-5 py-1 text-lg font-semibold">
-                  102 active cases
+                  a dedicated team
                 </p>
               </div>
             </div>

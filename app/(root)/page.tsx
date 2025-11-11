@@ -7,10 +7,12 @@ import Image from "next/image";
 import Impact from "@/components/Impact";
 import CTA from "@/components/CTA";
 import Footer from "@/components/common/Footer";
+import Navbar from "@/components/common/Navbar";
 
 export default function Home() {
   return (
     <div>
+      <Navbar />
       <Hero />
       <About />
       <Services />

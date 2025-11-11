@@ -13,11 +13,37 @@ const Hero = () => {
 
   useGSAP(() => {
     const headingText = new SplitText(headingRef.current, { type: "words" });
-    gsap.from(".hero-ellipse", {
+    const word = headingText.words;
+
+    const tl = gsap.timeline();
+
+    tl.from(".hero-ellipse", {
       scale: () => 7,
       duration: 3,
       delay: 0.2,
-    });
+    })
+      .from(
+        word,
+        {
+          y: -40,
+          opacity: 0,
+          stagger: 0.09,
+        },
+        ">-0.5",
+      )
+      .fromTo(
+        ".cta-btn",
+        {
+          y: 40,
+          opacity: 0,
+        },
+        {
+          y: 0,
+          opacity: 1,
+          stagger: 0.09,
+        },
+        "<0.5",
+      );
   }, []);
 
   return (
@@ -49,9 +75,9 @@ const Hero = () => {
             <span className="text-secondary">compassion</span>.
           </h1>
           <div className="mt-7 flex flex-wrap justify-center gap-x-7 gap-y-5 sm:mt-10">
-            <PimaryButton>Become a parent</PimaryButton>
-            <PimaryButton>Become an egg donor</PimaryButton>
-            <PimaryButton>Become a surrogate</PimaryButton>
+            <PimaryButton className="cta-btn">Become a parent</PimaryButton>
+            <PimaryButton className="cta-btn">Become an egg donor</PimaryButton>
+            <PimaryButton className="cta-btn">Become a surrogate</PimaryButton>
           </div>
         </div>
       </div>

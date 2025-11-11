@@ -1,33 +1,5 @@
 import React from "react";
 import SectionTitle from "./common/SectionTitle";
-const ctaData = [
-  {
-    title: "Babies Born",
-    value: 220,
-    suffix: "+",
-  },
-  {
-    title: "Active Cases",
-    value: 102,
-  },
-  {
-    title: "Countries Represented",
-    value: 46,
-  },
-  {
-    title: "Embryo Transfers (Average per successful birth)",
-    value: 2.5,
-  },
-  {
-    title: "Surrogacy Countries",
-    value: 12,
-  },
-  {
-    title: "Years of Experience",
-    value: 11,
-    suffix: "+",
-  },
-];
 
 const Impact = () => {
   return (

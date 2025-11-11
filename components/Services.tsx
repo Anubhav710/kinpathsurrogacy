@@ -79,7 +79,7 @@ const Services = () => {
       <div
         ref={ref}
         id="box-1"
-        className="bg-brown-primary padding-x relative w-full rounded-t-[3.5rem] py-16"
+        className="bg-brown-primary padding-x relative w-full rounded-t-4xl py-16 sm:rounded-t-[3.5rem]"
       >
         <div className="flex flex-col gap-y-3 sm:flex-row sm:items-start">
           {/* Left Side  */}
@@ -143,7 +143,7 @@ const Services = () => {
       <div className="bg-brown-primary">
         <div
           id="box-2"
-          className="bg-primary padding-x relative h-screen w-full rounded-t-[3.5rem] py-16"
+          className="bg-primary padding-x relative h-screen w-full rounded-t-4xl py-16 sm:rounded-t-[3.5rem]"
         >
           <div className="flex flex-col gap-y-3 sm:flex-row sm:items-start">
             {/* Left Side  */}
@@ -206,7 +206,7 @@ const Services = () => {
       {/* Box-3  */}
       <div
         id="box-3"
-        className="bg-brown-primary padding-x relative h-screen w-full rounded-t-[3.5rem] py-16"
+        className="bg-brown-primary padding-x relative h-screen w-full rounded-t-4xl py-16 sm:rounded-t-[3.5rem]"
       >
         <div className="flex flex-col gap-y-3 sm:flex-row sm:items-start">
           {/* Left Side  */}

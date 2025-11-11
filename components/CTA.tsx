@@ -5,7 +5,7 @@ const CTA = () => {
   return (
     <section className="padding-x padding-y">
       <div className="mx-auto max-w-6xl">
-        <h1 className="text-dark-brown text-center text-5xl leading-14">
+        <h1 className="text-dark-brown text-center text-2xl md:text-5xl">
           Whether you're <span className="font-bold">growing your family</span>{" "}
           or <span className="font-bold">helping someone else </span>
           grow theirs, KinPath is here for you.

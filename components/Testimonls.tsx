@@ -49,45 +49,72 @@ const testimonials = [
 ];
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import "swiper/css";
+import { Navigation } from "swiper/modules";
+
 import SectionTitle from "./common/SectionTitle";
+import { FaArrowRight, FaArrowLeft } from "react-icons/fa6";
+import "swiper/css";
+import "swiper/css/navigation";
 
 const Testimonls = () => {
   return (
     <section className="padding-x padding-y">
-      <SectionTitle title="Testimonials & Success Stories" />
-
-      <Swiper
-        spaceBetween={50}
-        slidesPerView={1}
-        breakpoints={{
-          640: {
-            slidesPerView: 2,
-            spaceBetween: 30,
-          },
-          1024: {
-            slidesPerView: 3,
-            spaceBetween: 40,
-          },
-        }}
-        onSlideChange={() => console.log("slide change")}
-        onSwiper={(swiper) => console.log(swiper)}
-        className="testimonials-swiper"
-      >
-        {testimonials.map((item) => (
-          <SwiperSlide>
-            <div className="bg-secondary flex h-full w-full flex-col rounded-4xl p-7">
-              <div className="aspect-16/10 w-full rounded-4xl bg-gray-600"></div>
-              <div className="mt-5">
-                <h2 className="text-dark-brown mb-2 text-3xl font-semibold">
-                  {item.name}
-                </h2>
-                <p className="text-dark-brown text-lg">{item.message}</p>
+      <div className="relative">
+        <div className="flex items-center justify-between">
+          <SectionTitle title="Testimonials & Success Stories" />
+          {/* button container  */}
+          <div className="relative z-20 flex gap-x-6">
+            <button
+              className="custom-main-prev-button ring-dark-brown text-dark-brown hover:bg-secondary mb-7 flex size-11 cursor-pointer items-center justify-center rounded-full ring-2 transition-all duration-300 ease-in-out hover:ring-0"
+              aria-label="Previous slide"
+            >
+              <FaArrowLeft />
+            </button>
+            <button
+              className="custom-main-next-button ring-dark-brown text-dark-brown hover:bg-secondary mb-7 flex size-11 cursor-pointer items-center justify-center rounded-full ring-2 transition-all duration-300 ease-in-out hover:ring-0"
+              aria-label="Next slide"
+            >
+              <FaArrowRight />
+            </button>
+          </div>
+        </div>
+        <Swiper
+          spaceBetween={50}
+          slidesPerView={1}
+          speed={1200}
+          loop={true}
+          breakpoints={{
+            640: {
+              slidesPerView: 2,
+              spaceBetween: 30,
+            },
+            1024: {
+              slidesPerView: 3,
+              spaceBetween: 40,
+            },
+          }}
+          modules={[Navigation]}
+          navigation={{
+            nextEl: ".custom-main-next-button",
+            prevEl: ".custom-main-prev-button",
+          }}
+          className="testimonials-swiper pt-3!"
+        >
+          {testimonials.map((item) => (
+            <SwiperSlide key={item.id}>
+              <div className="bg-secondary flex h-full w-full flex-col rounded-4xl p-7">
+                <div className="aspect-16/10 w-full rounded-4xl bg-gray-600"></div>
+                <div className="mt-5">
+                  <h2 className="text-dark-brown mb-2 text-3xl font-semibold">
+                    {item.name}
+                  </h2>
+                  <p className="text-dark-brown text-lg">{item.message}</p>
+                </div>
               </div>
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
     </section>
   );
 };

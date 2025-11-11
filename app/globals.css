@@ -11,7 +11,7 @@
 
 @layer utilities {
   .padding-x {
-    @apply px-5 sm:px-7;
+    @apply px-5 sm:px-7 lg:px-14;
   }
   .padding-y {
     @apply py-10 sm:py-20;

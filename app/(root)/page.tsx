@@ -6,6 +6,7 @@ import Testimonls from "@/components/Testimonls";
 import Image from "next/image";
 import Impact from "@/components/Impact";
 import CTA from "@/components/CTA";
+import Footer from "@/components/common/Footer";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Testimonls />
       <Impact />
       <CTA />
+      <Footer />
     </div>
   );
 }

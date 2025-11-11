@@ -33,7 +33,7 @@ const Impact = () => {
   return (
     <section>
       {/* container  */}
-      <div className="bg-[url('/images/cta.webp')] bg-cover bg-center bg-no-repeat">
+      <div className="overflow-hidden rounded-4xl bg-[url('/images/cta.webp')] bg-cover bg-center bg-no-repeat sm:rounded-[3.5rem]">
         <div className="padding-x padding-y bg-black/35 text-white">
           <SectionTitle title="Our Impact in Numbers" isGray />
           <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">

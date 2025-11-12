@@ -102,7 +102,7 @@ const Footer = () => {
         </div>
         {/* right container  */}
 
-        <div className="flex w-full flex-1 justify-between gap-x-5 sm:flex-[1.5]">
+        <div className="flex w-full flex-1 flex-wrap justify-between gap-x-5 max-sm:gap-y-3.5 sm:flex-[1.5]">
           {footer.map((item) => {
             return (
               <div key={item.title}>
@@ -123,7 +123,7 @@ const Footer = () => {
           })}
         </div>
       </div>
-      <div className="text-brown-primary mt-7 flex items-center justify-between">
+      <div className="text-brown-primary mt-7 flex items-center justify-between gap-y-3 max-sm:flex-col">
         <div className="space-x-4">
           <Link href={"/"}>Cookie Policy</Link>
           <Link href={"/"}>Privacy Statement</Link>
